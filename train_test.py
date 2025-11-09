@@ -22,8 +22,7 @@ from datasets import Dataset
 
 
 # Configuration
-# Using SmolLM as an open alternative to MobileLLM-Pro (which is gated)
-MODEL_NAME = "HuggingFaceTB/SmolLM-135M"  # Open alternative, 135M parameters
+MODEL_NAME = "facebook/MobileLLM-Pro"
 ADAPTER_OUTPUT_DIR = "./lora-adapter-test"
 DATA_DIR = "./data"
 

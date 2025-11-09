@@ -7,7 +7,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 from peft import PeftModel
 
 # Configuration
-BASE_MODEL = "HuggingFaceTB/SmolLM-135M"
+BASE_MODEL = "facebook/MobileLLM-Pro"
 ADAPTER_PATH = "./lora-adapter-test"
 
 def test_inference():
