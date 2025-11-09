@@ -43,6 +43,7 @@ models/
 *.safetensors
 checkpoint-*/
 lora-adapter/
+lora-adapter-test/
 wandb/
 
 # Data files (except structure)
